@@ -1,2 +1,16 @@
 .DS_Store
 
+# Environment and secret files
+.env
+.env.*
+.env.local
+.env.*.local
+
+# Credentials and keys
+*.pem
+*.key
+*.p12
+*.pfx
+credentials.json
+service-account*.json
+
